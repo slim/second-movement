@@ -56,3 +56,14 @@ python3 -m http.server -d build-sim
 ```
 
 Finally, visit [firmware.html](http://localhost:8000/firmware.html) to see your work.
+
+Optional : Configuring environment
+-----------------------------------
+This project has a `.envrc` for automatically configuring your envionment. For this to work, you will need to install [direnv](https://direnv.net). You can then create a `.env` file containing all your environment variables
+
+```.env
+BOARD=sensorwatch_red
+DISPLAY=classic
+```
+
+All the environment variables will be automatically set when you enter the project directory and you will be able to compile by issuing a clean `make` or `emmake make`
